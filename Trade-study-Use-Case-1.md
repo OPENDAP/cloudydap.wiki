@@ -1,4 +1,4 @@
-Use Case Name:
+# Use Case Name:
 
 Access the CF-enabled Hyrax DDS, DAS, DMR and Data responses of NASA sample HDF5 products stored at S3
 Scope:
