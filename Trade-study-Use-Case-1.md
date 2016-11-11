@@ -57,6 +57,7 @@ $curl -s http://52.55.197.86:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetSt
 $curl -s -g http://52.55.197.86:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dods\?Topography\[0:20:179\]\[0:20:359\] -o airs_d2_ss.bin
 
 3) The curl output from the EC2+S3 should be the same as the curl output from the non-cloud Hyrax server.
+
 $diff airs_local.das airs.das
 $diff airs_local.dds airs.dds
 $diff airs_local_d2_ll.bin airs_d2_ll.bin
