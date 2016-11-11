@@ -1,6 +1,6 @@
 # Use Case Name:
 
-Access the CF-enabled Hyrax DDS, DAS, DMR and Data responses of NASA sample HDF5 products stored at S3
+Access the CF-enabled DAP2 Hyrax DDS, DAS and Data responses of NASA sample HDF5 products stored at S3
 # Scope:
 
 Hyrax framework installed at Amazon cloud system(EC2+S3)
@@ -13,12 +13,13 @@ A NASA Earth Science researcher who would like to access the HDF5 products store
 # Stakeholders and Interests:
 
  General public who are interested in retrieving information of NASA HDF5 products via Hyrax,  NASA ESDIS and Raytheon BEDI2 project managers
-Preconditions:
 
-    Apache Tomcat is installed successfully at EC2  
-    Hyrax is also installed at Amazon EC2 successfully
-    All NASA sample HDF5 products are put at S3 successfully
-    A Hyrax server is installed at a non-cloud (i.e., local) Linux server and NASA sample HDF5 products should also be put under the non-cloud  (i.e., local) Linux server
+# Preconditions:
+
+*     Apache Tomcat is installed successfully at EC2  
+*     Hyrax is also installed at Amazon EC2 successfully
+*     All NASA sample HDF5 products are put at S3 successfully
+*     A Hyrax server is installed at a non-cloud (i.e., local) Linux server and NASA sample HDF5 products should also be put under the non-cloud  (i.e., local) Linux server
 
 Minimal Guarantee
 
