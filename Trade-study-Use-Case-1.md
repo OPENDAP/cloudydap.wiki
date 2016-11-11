@@ -26,7 +26,7 @@ For DAP2 under the configuration of the CF option of the HDF5 handler
 *      The binary output of Data response (including both with and without expression constraint) from chosen variables of one sample NASA HDF5 file are the same as those obtained from the Hyrax service on a non-cloud Linux server
 
 # Success Guarantee
-For DAP2 and DAP4 under the configuration of the CF option the HDF5 handler
+For DAP2 under the configuration of the CF option the HDF5 handler
 *     DDS, DAS output from all sample NASA HDF5 files from EC2+S3 are the same as those obtained from the Hyrax service on a non-cloud Linux server
 *     The binary output of DAP2 Data response (including both with and without expression constraint) from chosen variables of one sample NASA HDF5 file are the same as those obtained from the Hyrax service on a non-cloud Linux server
 *     The time and the expense of a DAP response from cloud can be measured
