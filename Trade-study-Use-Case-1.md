@@ -1,16 +1,16 @@
 # Use Case Name:
 
 Access the CF-enabled Hyrax DDS, DAS, DMR and Data responses of NASA sample HDF5 products stored at S3
-Scope:
+# Scope:
 
 Hyrax framework installed at Amazon cloud system(EC2+S3)
-Level:
+# Level:
 
 sub-function
-Primary Actor:
+# Primary Actor:
 
 A NASA Earth Science researcher who would like to access the HDF5 products stored in cloud via the Hyrax OPeNDAP server
-Stakeholders and Interests:
+# Stakeholders and Interests:
 
  General public who are interested in retrieving information of NASA HDF5 products via Hyrax,  NASA ESDIS and Raytheon BEDI2 project managers
 Preconditions:
