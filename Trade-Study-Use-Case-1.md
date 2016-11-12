@@ -18,7 +18,7 @@ A NASA Earth Science researcher who would like to access the HDF5 products store
 *     Hyrax is also installed at Amazon EC2 successfully
 *     All NASA sample HDF5 products are put at S3 successfully
 *     A Hyrax server is installed at a non-cloud (i.e., local) Linux server and NASA sample HDF5 products should also be put under the non-cloud  (i.e., local) Linux server
-*     The HDF5 handler is configured to use the EnableCF option for both the Hyrax servers installed at Amazon EC2 and non-cloud Linux server 
+*     The HDF5 handler is configured to use the EnableCF option for the Hyrax servers installed at Amazon EC2 and non-cloud Linux server 
 
 # Minimal Guarantee
 For DAP2 under the configuration of the CF option of the HDF5 handler
