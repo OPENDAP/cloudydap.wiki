@@ -1,6 +1,6 @@
 # Use Case Name
 Access the default DAP4 Hyrax DMR and Data responses of NASA sample HDF5 products stored at S3
-(FILL IN LATER)
+
 # Scope
 Hyrax framework installed at Amazon cloud system(EC2+S3)
 
@@ -20,13 +20,13 @@ A NASA Earth Science researcher who would like to access the HDF5 products store
 *     A Hyrax server is installed at a non-cloud (i.e., local) Linux server and NASA sample HDF5 products should also be put under the non-cloud  (i.e., local) Linux server
 
 # Minimal Guarantee
-For DAP4 under the configuration of the CF option of the HDF5 handler
+For DAP4 under the configuration of the default option of the HDF5 handler
 
 *      DMR output of one sample NASA HDF5 file from EC2+S3 are the same as those obtained from the Hyrax service on a non-cloud Linux server
 *      The binary output of Data response (including both with and without expression constraint) from chosen variables of one sample NASA HDF5 file are the same as those obtained from the Hyrax service on a non-cloud Linux server
 
 # Success Guarantee
-For DAP4 under the configuration of the CF option the HDF5 handler
+For DAP4 under the configuration of the default option the HDF5 handler
 *     DMR output from all sample NASA HDF5 files from EC2+S3 are the same as those obtained from the Hyrax service on a non-cloud Linux server
 *     The binary output of DAP4 Data response (including both with and without expression constraint) from chosen variables of all sample NASA HDF5 files are the same as those obtained from the Hyrax service on a non-cloud Linux server
 *     The time and the expense of a DAP response from cloud can be measured
