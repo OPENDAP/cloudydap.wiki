@@ -1,5 +1,5 @@
 # Use Case Name
-Generate a netCDF-4 file with the CF-enabled DAP2 Hyrax responses of NASA sample HDF5 products stored at S3
+Output netCDF-4 files with the CF-enabled DAP2 Hyrax filenetCDF responses of NASA sample HDF5 products stored at S3
 
 # Scope
 Hyrax framework installed at Amazon cloud system(EC2+S3)
@@ -19,7 +19,7 @@ A NASA Earth Science researcher who would like to access the HDF5 products store
 *     All NASA sample HDF5 products are put at S3 successfully
 *     A Hyrax server is installed at a non-cloud (i.e., local) Linux server and NASA sample HDF5 products should also be put under the non-cloud  (i.e., local) Linux server
 *     The HDF5 handler is configured to use the EnableCF option for the Hyrax servers installed at Amazon EC2 and non-cloud Linux server 
-*     netCDF-4 is installed at Amazon EC2 successfully 
+*     netCDF-4 is installed at Amazon EC2 and non-cloud Linux server successfully 
 
 # Minimal Guarantee
 For DAP2 under the configuration of the CF option of the HDF5 handler
@@ -36,27 +36,20 @@ When a user checks the filenetCDF output from EC2+S3 with a curl script at a Lin
 
 # Main Success Scenario 
 ## Using Curl
-1.  Obtain the DDS,DAS and data values from the examined variables of the sample NASA files with the curl command from the non-cloud Hyrax server.
+1.  Obtain the netCDF-4 files via the Hyrax filenetCDF module from the sample NASA HDF5 files with the curl command from the non-cloud Hyrax server.
 
     ```
-$curl -s http://localhost:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.das -o airs_local.das
-$curl -s http://localhost:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dds -o airs_local.dds
-$curl -s http://localhost:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dods\?Latitude,Longitude,Topography -o airs_local_d2_ll.bin
-$curl -s -g http://localhost:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dods\?Topography\[0:20:179\]\[0:20:359\] -o airs_local_d2_ss.bin
+$curl -s http://localhost:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.nc4 -o airs_local.nc4
+
     ```
 2. Run the curl scripts on a linux or MacOS client machine that check the sample NASA files for the Hyrax server installed on the EC2+S3.
 
     ```
-$curl -s http://52.55.197.86:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.das -o airs.das
-$curl -s http://52.55.197.86:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dds -o airs.dds
-$curl -s http://52.55.197.86:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dods\?Latitude,Longitude,Topography -o airs_d2_ll.bin
-$curl -s -g http://52.55.197.86:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dods\?Topography\[0:20:179\]\[0:20:359\] -o airs_d2_ss.bin
-   ```
-3. The curl output from the EC2+S3 should be the same as the curl output from the non-cloud Hyrax server.
+curl -s http://52.55.197.86:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.nc4 -o airs.nc4
 
    ```
-$diff airs_local.das airs.das
-$diff airs_local.dds airs.dds
-$diff airs_local_d2_ll.bin airs_d2_ll.bin
-$diff airs_local_d2_ss.bin airs_d2_ss.bin
+3. The netCDF4 file obtained from the EC2+S3 should be the same as the netCDF4 file obtained from the non-cloud Hyrax server.
+
+   ```
+$h5diff airs_local.nc4 airs.nc4
    ```
