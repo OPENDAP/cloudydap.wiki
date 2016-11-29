@@ -27,23 +27,23 @@ For DAP2 under the configuration of the CF option of the HDF5 handler
       
 # Success Guarantee
 For DAP2 under the configuration of the CF option the HDF5 handler
-*     (FILL IN)
-*    
+*  The time and the expense of a DAP response from cloud can be measured
+
 # Trigger
 
-When a user checks the DAP responses from EC2+S3 with a curl script at a Linux or MacOS machine that serves as a client.
+When a user checks the DAP responses from EC2+S3 with an aggregation shell script at a Linux or MacOS machine that serves as a client.
 
 # Main Success Scenario 
-## Using Curl
-1.  (Fill in or revise) Obtain the DDS,DAS and data values from the examined variables of the sample NASA files with the curl command from the non-cloud Hyrax server.
+## Using besstandalone
+1.  Obtain the data values from the examined variable of the $n$ sample NASA files with besstandalone command from the non-cloud Hyrax server.
 
     ```
-$curl -s http://localhost:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.das -o airs_local.das
-$curl -s http://localhost:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dds -o airs_local.dds
-$curl -s http://localhost:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dods\?Latitude,Longitude,Topography -o airs_local_d2_ll.bin
-$curl -s -g http://localhost:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dods\?Topography\[0:20:179\]\[0:20:359\] -o airs_local_d2_ss.bin
+$besstandalone -s airs_local_1.bin
+$besstandalone -s airs_local_2.bin
+...
+$besstandalone -s airs_local_n.bin
     ```
-2. (Fill in or revise) Run the curl scripts on a linux or MacOS client machine that check the sample NASA files for the Hyrax server installed on the EC2+S3.
+2. .
 
     ```
 $curl -s http://52.55.197.86:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.das -o airs.das
