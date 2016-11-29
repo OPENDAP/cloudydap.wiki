@@ -23,8 +23,8 @@ A NASA Earth Science researcher who would like to access the HDF5 products store
 # Minimal Guarantee
 For DAP2 under the configuration of the CF option of the HDF5 handler
 
-*     (FILL IN)
-*      
+* The binary outputs of Data response with constraint expression from a selected variable of sample NASA HDF5 files are the same as those obtained from the Hyrax service on a non-cloud Linux server
+      
 # Success Guarantee
 For DAP2 under the configuration of the CF option the HDF5 handler
 *     (FILL IN)
