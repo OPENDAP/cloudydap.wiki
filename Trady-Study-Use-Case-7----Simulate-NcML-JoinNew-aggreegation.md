@@ -37,19 +37,23 @@ When a user checks the DAP responses from EC2+S3 with a curl script at a Linux o
 # Main Success Scenario 
 ## Using besstandalone
 1. Obtain the data values from the examined variable of the *n* sample NASA files with besstandalone command from the non-cloud Hyrax server.
+
     ```
 $besstandalone -c <bes.conf> -i <bescmd_1.xml> -f airs_local_1.bin
 $besstandalone -c <bes.conf> -i <bescmd_2.xml> -f airs_local_2.bin
 ...
 $besstandalone -c <bes.conf> -i <bescmd_n.xml> -f airs_local_n.bin
     ```
+
 2. Obtain the data values from the examined variable of the n sample NASA files with besstandalone command from the cloud Hyrax server.
+
    ```
 $besstandalone -c <bes.conf> -i <bescmd_1.xml> -f airs_1.bin
 $besstandalone -c <bes.conf> -i <bescmd_2.xml> -f airs_2.bin
 ...
 $besstandalone -c <bes.conf> -i <bescmd_n.xml> -f airs_n.bin
    ```
+
 3. The besstandalone output from the EC2+S3 should be the same as the output from the non-cloud Hyrax server.
 
    ```
