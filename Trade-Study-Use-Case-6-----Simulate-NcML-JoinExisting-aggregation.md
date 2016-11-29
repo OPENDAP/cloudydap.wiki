@@ -43,7 +43,7 @@ $besstandalone -c <bes.conf> -i <bescmd_2.xml> -f merra_local_2.bin
 ...
 $besstandalone -c <bes.conf> -i <bescmd_n.xml> -f merra_local_n.bin
     ```
-2. Obtain the data values from the examined variable of the *n* sample NASA files with besstandalone command from the cloud Hyrax server..
+2. Obtain the data values from the examined variable of the *n* sample NASA files with besstandalone command from the cloud Hyrax server.
 
    ```
 $besstandalone -c <bes.conf> -i <bescmd_1.xml> -f merra_1.bin
