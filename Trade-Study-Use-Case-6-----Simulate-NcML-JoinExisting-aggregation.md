@@ -51,7 +51,7 @@ $besstandalone -c <bes.conf> -i <bescmd_2.xml> -f merra_2.bin
 ...
 $besstandalone -c <bes.conf> -i <bescmd_n.xml> -f merra_n.bin
    ```
-3. The curl output from the EC2+S3 should be the same as the output from the non-cloud Hyrax server.
+3. The besstandalone output from the EC2+S3 should be the same as the output from the non-cloud Hyrax server.
 
    ```
 $diff merra_local_1.bin merra_1.bin
