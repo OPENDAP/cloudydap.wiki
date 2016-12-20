@@ -6,6 +6,8 @@
 
   `pip install pydap -U`
 
+  
 # References
 
 1. https://disc.gsfc.nasa.gov/registration/registration-for-data-access#python
+2. http://www.pydap.org/en/latest/client.html#urs-nasa-earthdata
