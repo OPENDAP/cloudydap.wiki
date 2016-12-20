@@ -1,6 +1,8 @@
 # Introduction
 
-  GES DISC runs Hyrax server that requires URS authentication [1]. This document explains how to use PyDAP to access and visualize GES DISC data products. 
+  GES DISC runs Hyrax server that requires URS authentication [1]. They also started using http**s** instead of http. This document explains how to use PyDAP to access and visualize GES DISC data products. 
+
+# Setup
 
 First, make sure that your pydap is up-to-date. 
 
@@ -14,6 +16,14 @@ Second, set up session correctly according to [2].
     session = setup_session('username', 'password') # Use yours here.
     url = 'https://acdisc.gesdisc.eosdis.nasa.govacdis/opendap/HDF-EOS5/Aura_MLS_Level2/ML2BRO.004/2016/MLS-Aura_L2GP-BrO_v04-23-c03_2016d303.he5'
     dataset = open_url(url, session=session)
+
+Finally, test if dataset is read correctly. 
+
+    print dataset
+
+If you see a list of variable names like below, you're ready to use PyDAP!
+
+    <DatasetType with children 'BrO_AscDescMode', 'BrO_Convergence', ..., 'BrO_APriori_Pressure'>
 
 # References
 
