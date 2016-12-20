@@ -6,7 +6,17 @@
 
   `pip install pydap -U`
 
-  
+  Second, set up session correctly according to [1].
+ 
+  `
+from pydap.client import open_url
+from pydap.cas.urs import setup_session
+session = setup_session('username', 'password') # Use yours.
+url = 'http://acdisc.gesdisc.eosdis.nasa.govacdis/opendap/HDF-EOS5/Aura_MLS_Lev\
+el2/ML2BRO.004/2016/MLS-Aura_L2GP-BrO_v04-23-c03_2016d303.he5'
+dataset = open_url(url, session=session)
+  `
+
 # References
 
 1. https://disc.gsfc.nasa.gov/registration/registration-for-data-access#python
