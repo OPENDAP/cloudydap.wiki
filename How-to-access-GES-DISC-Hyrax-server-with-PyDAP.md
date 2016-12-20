@@ -25,6 +25,10 @@ If you see a list of variable names like below, you're ready to use PyDAP!
 
     <DatasetType with children 'BrO_AscDescMode', 'BrO_Convergence', ..., 'BrO_APriori_Pressure'>
 
+# Accessing and Visualizing data
+
+Here's a complete [MLS v4 example](https://github.com/OPENDAP/cloudydap/blob/master/python/test.ipynb) in Jupyter Notebook. 
+
 # References
 
 1. https://disc.gsfc.nasa.gov/registration/registration-for-data-access#python
