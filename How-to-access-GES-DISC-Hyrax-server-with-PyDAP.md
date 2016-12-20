@@ -1,3 +1,5 @@
 # Introduction
 
-  GES DISC runs Hyrax server that has URS turned on. This document explains how to use PyDAP to access and visualize GES DISC data products. 
+  GES DISC runs Hyrax server that requires URS authentication [1]. This document explains how to use PyDAP to access and visualize GES DISC data products. 
+
+1. https://disc.gsfc.nasa.gov/registration/registration-for-data-access#python
