@@ -6,7 +6,7 @@ First, make sure that your pydap is up-to-date.
 
   `pip install pydap -U`
 
-Second, set up session correctly according to [1].
+Second, set up session correctly according to [2].
 
 
     from pydap.client import open_url
