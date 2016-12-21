@@ -29,6 +29,10 @@ If you see a list of variable names like below, you're ready to use PyDAP!
 
 Here's a complete [MLS v4 example](https://github.com/OPENDAP/cloudydap/blob/master/python/MLS-Aura_L2GP-BrO_v04-23-c03_2016d302.he5.ipynb) in Jupyter Notebook. 
 
+# Alternative to PyDAP: netCDF4
+
+ NASA's Hyrax server uses HDF handlers that make their HDF product CF-compliant. Thus, it is possible to use netCDF4 Python library. Here's a complete [AIRS v6 example](https://github.com/OPENDAP/cloudydap/blob/master/python/AIRS.2003.02.05.L3.RetStd_IR001.v6.0.9.0.G13222004955.hdf.ncml.ipynb) in Jupyter Notebook. 
+
 # References
 
 1. https://disc.gsfc.nasa.gov/registration/registration-for-data-access#python
