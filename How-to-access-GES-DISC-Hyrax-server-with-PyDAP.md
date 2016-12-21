@@ -27,7 +27,7 @@ If you see a list of variable names like below, you're ready to use PyDAP!
 
 # Accessing and Visualizing data
 
-Here's a complete [MLS v4 example](https://github.com/OPENDAP/cloudydap/blob/master/python/test.ipynb) in Jupyter Notebook. 
+Here's a complete [MLS v4 example](https://github.com/OPENDAP/cloudydap/blob/master/python/MLS-Aura_L2GP-BrO_v04-23-c03_2016d302.he5.ipynb) in Jupyter Notebook. 
 
 # References
 
