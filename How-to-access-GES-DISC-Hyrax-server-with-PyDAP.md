@@ -33,6 +33,8 @@ Here's a complete [MLS v4 example](https://github.com/OPENDAP/cloudydap/blob/mas
 
  NASA's Hyrax server uses HDF handlers that make their HDF product CF-compliant. Thus, it is possible to use netCDF4 Python library. Here's a complete netCDF4-Python [AIRS v6 example](https://github.com/OPENDAP/cloudydap/blob/master/python/AIRS.2003.02.05.L3.RetStd_IR001.v6.0.9.0.G13222004955.hdf.ncml.ipynb) in Jupyter Notebook. 
 
+Note: This is somewhat misleading. It's true that Hyrax has code to make different kinds of data appear to follow CF-1.x, but that's not actually necessary to use the netcdf-python library. Pretty much any data that are arrays can be accessed this way. I figured I add this because you can use the netcdf4-python code with just a huge amount of DAP-served data (Hyrax, TDS, PyDAP, GDS, ERRDAP, ...). jhrg 1/10/17 
+
 # References
 
 1. https://disc.gsfc.nasa.gov/registration/registration-for-data-access#python
