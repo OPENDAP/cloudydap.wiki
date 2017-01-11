@@ -1,5 +1,5 @@
 # Use Case Name
-Output netCDF-4 files with the CF-enabled DAP2 Hyrax filenetCDF responses of NASA sample HDF5 products stored at S3
+Output netCDF-4 files with the CF-enabled DAP2 Hyrax [FileOut netCDF](http://docs.opendap.org/index.php/BES_-_Modules_-_FileOut_Netcdf) responses of NASA sample HDF5 products stored at S3
 
 # Scope
 Hyrax framework installed at Amazon cloud system(EC2+S3)
