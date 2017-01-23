@@ -1,4 +1,3 @@
-# Use Case Grooming
 In order for us to use the same set of use cases for testing all 3 proposed cloudy day architectures we need to modify and/or drop many of the existing use cases in order to migrate the DAP2 requests to DAP4. I personally think that testing things like the ascii data response and the fileout-netcdf response are not topical for this work and that we should stick to just the DAP4 responses in order to further simplify our testing.
 
 # Tagging Requests
