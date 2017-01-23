@@ -10,10 +10,10 @@ And when a BES XML command is being utilized the tag must be added as a new cont
 
      <bes:setContext name="cloudydap">A1CFT_STARTED_seconds-since-epoch</bes:setContext>
 
-In both cases the string _seconds-since-epoch_ would be replaced with the output of *_date +%s_* (ex: 1485208202) which should be the same for every request in a particular run of a collection of use cases.
+In both cases the string _seconds-since-epoch_ would be replaced with the output of "**_date +%s_**" (ex: 1485208202) which should be the same for every request in a particular run of a collection of use cases.
 
 # TODO
-Here's needs to be done:
+Here's what I see that needs to be done:
 
 1. Edit all existing requests and convert them (if possible and without creating duplicates) from a DAP2 request to the related DAP4 request. 
 1. For requests that utilize traditional Hyrax request URLs like this:
