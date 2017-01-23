@@ -3,15 +3,19 @@ In order for us to use the same set of use cases for testing all 3 proposed clou
 # Tagging Requests
 A tag needs to be added to the various requests sent to Hyrax so that the S3 requests can be associated with their concomitant UseCase runs. This can be done by adding a query parameter to every DAP4 URL:
 
-     cloudydap=A1CFT_STARTED_seconds-since-epoch 
+    cloudydap={UseCase}_{Arch}_STARTED_{seconds-since-epoch}
+
+where:
+
+* `{UseCase}` is the use case identifier, e.g. `UC1` for the Use Case 1.
+* `{Arch}` is the architecture identifier, e.g. `A1CFT` for Architecture #1 CF=True Hyrax server.
+* _seconds-since-epoch_ would be replaced with the output of a `date +%s` command (ex: 1485208202) which should be the same for every request in a particular run of a collection of the use cases.
 
 And when a BES XML command is being utilized the tag must be added as a new context command:
 
 ```xml
 <bes:setContext name="cloudydap">A1CFT_STARTED_seconds-since-epoch</bes:setContext>
 ```
-
-In both cases the string _seconds-since-epoch_ would be replaced with the output of "**_date +%s_**" (ex: 1485208202) which should be the same for every request in a particular run of a collection of use cases.
 
 # TODO
 Here's what I see that needs to be done:
