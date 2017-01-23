@@ -14,7 +14,7 @@ where:
 And when a BES XML command is being utilized the tag must be added as a new context command:
 
 ```xml
-<bes:setContext name="cloudydap">A1CFT_STARTED_seconds-since-epoch</bes:setContext>
+<bes:setContext name="cloudydap">{UseCase}_{Arch}_STARTED_{seconds-since-epoch}</bes:setContext>
 ```
 
 # TODO
