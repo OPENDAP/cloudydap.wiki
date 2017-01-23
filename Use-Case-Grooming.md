@@ -7,7 +7,9 @@ A tag needs to be added to the various requests sent to Hyrax so that the S3 req
 
 And when a BES XML command is being utilized the tag must be added as a new context command:
 
-     <bes:setContext name="cloudydap">A1CFT_STARTED_seconds-since-epoch</bes:setContext>
+```xml
+<bes:setContext name="cloudydap">A1CFT_STARTED_seconds-since-epoch</bes:setContext>
+```
 
 In both cases the string _seconds-since-epoch_ would be replaced with the output of "**_date +%s_**" (ex: 1485208202) which should be the same for every request in a particular run of a collection of use cases.
 
@@ -23,40 +25,48 @@ Here's what I see that needs to be done:
 
 1. The requests that utilize BES XML commands like this:
 
-        <?xml version="1.0" encoding="UTF-8"?>
-        <request reqID="some_unique_value" >
-            <setContext name="dap_format">dap2</setContext>
-            <setContainer name="MERRA2_400.tavgM_2d_int_Nx.201312" space="catalog">/s3/dap/cloudydap/merra2/MERRA2_400.tavgM_2d_int_Nx.201312.nc4</setContainer>
-            <define name="d">
-            <container name="MERRA2_400.tavgM_2d_int_Nx.201312" >
-                   <constraint>
-                     PRECCU[0:1:0][180:1:180][288:1:288]
-                   </constraint>
-            </container>
-            </define>
-            <get type="dods" definition="d" />
-        </request>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<request reqID="some_unique_value" >
+    <setContext name="dap_format">dap2</setContext>
+    <setContainer name="MERRA2_400.tavgM_2d_int_Nx.201312" space="catalog">/s3/dap/cloudydap/merra2/MERRA2_400.tavgM_2d_int_Nx.201312.nc4</setContainer>
+    <define name="d">
+    <container name="MERRA2_400.tavgM_2d_int_Nx.201312" >
+           <constraint>
+             PRECCU[0:1:0][180:1:180][288:1:288]
+           </constraint>
+    </container>
+    </define>
+    <get type="dods" definition="d" />
+</request>
+```
 
  will each need to be changed to employ the cloudy dap context tags
 
-        <?xml version="1.0" encoding="UTF-8"?>
-        <request reqID="some_unique_value" >
-            <setContext name="cloudydap"> A1CFT_STARTED_1485208202</setContext>
-            <setContainer name="MERRA2_400.tavgM_2d_int_Nx.201312" space="catalog">/s3/dap/cloudydap/merra2/MERRA2_400.tavgM_2d_int_Nx.201312.nc4</setContainer>
-            <define name="d">
-            <container name="MERRA2_400.tavgM_2d_int_Nx.201312" >
-                   <constraint>
-                     PRECCU[0:1:0][180:1:180][288:1:288]
-                   </constraint>
-            </container>
-            </define>
-            <get type="dods" definition="d" />
-        </request>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<request reqID="some_unique_value" >
+    <setContext name="cloudydap"> A1CFT_STARTED_1485208202</setContext>
+    <setContainer name="MERRA2_400.tavgM_2d_int_Nx.201312" space="catalog">/s3/dap/cloudydap/merra2/MERRA2_400.tavgM_2d_int_Nx.201312.nc4</setContainer>
+    <define name="d">
+    <container name="MERRA2_400.tavgM_2d_int_Nx.201312" >
+           <constraint>
+             PRECCU[0:1:0][180:1:180][288:1:288]
+           </constraint>
+    </container>
+    </define>
+    <get type="dods" definition="d" />
+</request>
+```
+
 1. The URLs used for the different architectures will also change, as will the setContainer objects sent to the BES.
 
 # Notes
 1. I have made most of these changes to the scripts in `cloudydap/shell/aggEmulator` 
 1. I noticed that some (all?) of the BES commands stored in `cloudydap/shell/use-cases` empty this element:
 
-            <setContext name="dap_format">dap2</setContext>
+```xml
+<setContext name="dap_format">dap2</setContext>
+```
+
 which as far as I know is not utilized or consumed by the BES.
