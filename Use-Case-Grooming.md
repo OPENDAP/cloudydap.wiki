@@ -69,10 +69,3 @@ Here's what I see that needs to be done:
 
 # Notes
 1. I have made most of these changes to the scripts in `cloudydap/shell/aggEmulator` 
-1. I noticed that some (all?) of the BES commands stored in `cloudydap/shell/use-cases` empty this element:
-
-```xml
-<setContext name="dap_format">dap2</setContext>
-```
-
-which as far as I know is not utilized or consumed by the BES.
