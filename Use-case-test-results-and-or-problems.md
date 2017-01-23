@@ -12,7 +12,13 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |01/08/2016|all              |0      |04:00 CST|
 
 
-
+# Performance of Arch #1 vs. #2
+|Date      |Test             |Arch #1|Arch #2  |
+|----------|-----------------|-------|---------|
+|01/23/2017|use case 1  DAS  |0.621s |2.440s   |
+|01/23/2017|use case 1  DDS  |0.160s |2.184s   |
+|01/23/2017|use case 1  DODS |0.246s |0.313s   |
+|01/23/2017|use case 1  SS   |0.103s |0.136s   |
 
 
 
