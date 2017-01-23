@@ -26,9 +26,12 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |01/23/2017|use case 3  DDS  |0.159s |0.153s   |#2 use c1|
 |01/23/2017|use case 3  DODS |0.231s |0.233s   |#2 use c1|
 |01/23/2017|use case 3  SS   |0.101s |0.103s   |#2 use c1|
+|01/23/2017|use case 1  DAS  |0.239s |0.347s   ||
+|01/23/2017|use case 1  DDS  |0.153s |0.223s   ||
+|01/23/2017|use case 1  DODS |0.237s |0.346s   ||
+|01/23/2017|use case 1  SS   |0.100s |0.136s   ||
 * weekly #1: Weekly test was running on Arch #1 server during the test. 
 * \#2 use c1: Arch #2 used the use case #1 (CF=true option).
-
 
 
 
