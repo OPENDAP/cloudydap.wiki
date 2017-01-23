@@ -13,13 +13,15 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 
 
 # Performance of Arch #1 vs. #2
-|Date      |Test             |Arch #1|Arch #2  |
+|Date      |Test             |Arch #2|Arch #1  |
 |----------|-----------------|-------|---------|
 |01/23/2017|use case 1  DAS  |0.621s |2.440s   |
 |01/23/2017|use case 1  DDS  |0.160s |2.184s   |
 |01/23/2017|use case 1  DODS |0.246s |0.313s   |
 |01/23/2017|use case 1  SS   |0.103s |0.136s   |
-
+|01/23/2017|use case 2  DMR  |0.318s |14.804s  |
+|01/23/2017|use case 2  DAP4 |0.289s |0.401s   |
+|01/23/2017|use case 2  D4SS |0.222s |0.306s   |
 
 
 
