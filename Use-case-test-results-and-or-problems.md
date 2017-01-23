@@ -35,6 +35,8 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |01/23/2017|use case 2  D4SS |0.056s |0.375s   |dmrpp    |
 * weekly #1: Weekly test was running on Arch #1 server during the test. 
 * \#2 use c1: Arch #2 used the use case #1 (CF=true option).
+* dmrpp: Arch #2 used dmrpp resource instead of S3 gateway.
+
 
 
 
