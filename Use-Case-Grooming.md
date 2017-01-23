@@ -17,7 +17,7 @@ And when a BES XML command is being utilized the tag must be added as a new cont
 <bes:setContext name="cloudydap">{UseCase}_{Arch}_STARTED_{seconds-since-epoch}</bes:setContext>
 ```
 
-I'll use a concrete example for the rest of the examples: *UC1_A2CFT_1485208202*
+I'll use a concrete example for the rest of the examples: *UC1_A2CFT_STARTED_1485208202*
 
 # TODO
 Here's what I see that needs to be done:
@@ -27,7 +27,7 @@ Here's what I see that needs to be done:
     http://a2cft.opendap.org:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dmrpp.dap?dap4.ce=Topography[0:20:179][0:20:359]
 
     The URL will need the new cloudy dap parameter:
-     http://a2cft.opendap.org:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dmrpp.dap?dap4.ce=Topography[0:20:179][0:20:359]&cloudydap= UC1_A2CFT_1485208202
+     http://a2cft.opendap.org:8080/s3/dap/cloudydap/airs/AIRS.2015.01.01.L3.RetStd_IR001.v6.0.11.0.G15013155825.nc.h5.dmrpp.dap?dap4.ce=Topography[0:20:179][0:20:359]&cloudydap= UC1_A2CFT_STARTED_1485208202
 
 1. The requests that utilize BES XML commands like this:
 
@@ -52,7 +52,7 @@ Here's what I see that needs to be done:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <request reqID="some_unique_value" >
-    <setContext name="cloudydap">UC1_A2CFT_1485208202</setContext>
+    <setContext name="cloudydap">UC1_A2CFT_STARTED_1485208202</setContext>
     <setContainer name="MERRA2_400.tavgM_2d_int_Nx.201312" space="catalog">/s3/dap/cloudydap/merra2/MERRA2_400.tavgM_2d_int_Nx.201312.nc4</setContainer>
     <define name="d">
     <container name="MERRA2_400.tavgM_2d_int_Nx.201312" >
