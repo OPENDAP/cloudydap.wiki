@@ -52,6 +52,7 @@ Here's what I see that needs to be done:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <request reqID="some_unique_value" >
+    <setContext name="dap_format">dap2</setContext>
     <setContext name="cloudydap">UC1_A1CFT_STARTED_1485208202</setContext>
     <setContainer name="MERRA2_400.tavgM_2d_int_Nx.201312" space="catalog">/s3/dap/cloudydap/merra2/MERRA2_400.tavgM_2d_int_Nx.201312.nc4</setContainer>
     <define name="d">
