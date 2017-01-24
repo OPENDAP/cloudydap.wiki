@@ -66,7 +66,7 @@ Here's what I see that needs to be done:
 </request>
 ```
 
-1. The URLs used for the different architectures will also change, as will the setContainer objects sent to the BES.
 
 # Notes
+1. The URLs used for the different architectures will also change, as will the setContainer objects sent to the BES.
 1. I have made most of these changes to the scripts in `cloudydap/shell/aggEmulator` 
