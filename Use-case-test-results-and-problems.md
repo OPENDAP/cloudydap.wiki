@@ -10,6 +10,7 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |12/18/2016|use case 7       |1      |02:22 PST|
 |12/25/2016|all              |0      |04:00 CST|
 |01/08/2016|all              |0      |04:00 CST|
+|01/23/2016|all              |0      |12:00 CST|
 
 
 # Performance of Arch #1 vs. #2
