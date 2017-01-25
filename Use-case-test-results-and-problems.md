@@ -16,6 +16,9 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 # Performance of Arch #1 vs. #2
 |Date      |Test             |Arch #2|Arch #1  |Note     |
 |----------|-----------------|-------|---------|---------|
+|01/25/2017|use case 2  DMR  |0.808s |0.742s   |dmrpp    |
+|01/25/2017|use case 2  DAP4 |1.093s |0.720s   |dmrpp    |
+|01/25/2017|use case 2  D4SS |0.790s |0.545s   |dmrpp    |
 |01/25/2017|use case 7  aggM |2m 24s |33m      |dmrpp+bln|
 |01/25/2017|use case 6  aggM |4m     |15m      |dmrpp+bst|
 |01/23/2017|use case 1  DAS  |0.621s |2.440s   |weekly #1|
@@ -36,12 +39,12 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |01/23/2017|use case 2  DMR  |0.062s |0.479 s  |dmrpp    |
 |01/23/2017|use case 2  DAP4 |0.056s |0.447s   |dmrpp    |
 |01/23/2017|use case 2  D4SS |0.056s |0.375s   |dmrpp    |
+
 * weekly #1: Weekly test was running on Arch #1 server during the test. 
 * \#2 use c1: Arch #2 used the use case #1 (CF=true option).
 * dmrpp: Arch #2 used dmrpp resource instead of S3 gateway.
 * drmpp+bst: Arch #2 used dmrpp resource and besstandalone. Arch #1 used bescmdln.
 * drmpp+bln: Arch #2 used dmrpp resource and bescmdln. Arch #1 also used bescmdln.
-
 
 
 
