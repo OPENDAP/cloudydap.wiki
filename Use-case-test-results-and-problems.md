@@ -20,7 +20,7 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |01/25/2017|use case 2  DMR  |0.808s |0.742s   |dmrpp    |
 |01/25/2017|use case 2  DAP4 |1.093s |0.720s   |dmrpp    |
 |01/25/2017|use case 2  D4SS |0.790s |0.545s   |dmrpp    |
-|01/25/2017|use case 7  aggA |2m 24s |33m      |dmrpp+bln|
+|01/25/2017|use case 7  aggA |2m 24s |57m      |dmrpp+bln|
 |01/25/2017|use case 6  aggM |4m     |18m      |dmrpp+bst|
 |01/23/2017|use case 1  DAS  |0.621s |2.440s   |weekly #1|
 |01/23/2017|use case 1  DDS  |0.160s |2.184s   |weekly #1|
