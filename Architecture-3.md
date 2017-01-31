@@ -21,6 +21,8 @@ And I have added it to our DNS service as cloudydap.opendap.org
 
 # Shell Scripts For Use Cases
 
+The shell scripts checked into 
+## Aggregation Emulator Scripts
 I have created a branch of the cloudydap github project called arch3: https://github.com/OPENDAP/cloudydap/tree/arch3
 In which I have altered the aggemujator scripts as follows:
 
@@ -39,6 +41,9 @@ Usage Example:
 ```
 ./arch2_aggTestMerra2 UC6
 ```
+
+## Use-Case Scripts
+The scripts in `cloudydap/shell/use-cases` will need additional work to map them into this new service stack.
 
 # TODO
 
