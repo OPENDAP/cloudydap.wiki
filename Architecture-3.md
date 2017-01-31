@@ -3,9 +3,11 @@ The code for Architecture 3 is now up and running. As I was writing A3 I realize
 
 **Why is the A2 use-case the "same" code as before?** Because under the hood in the C++ code the H4ByteStream objects used by the implementation always had a _data_url_. In the code we originally ran for A2 the parser collected the top level _xml:base_ attribute and propagated it into each instance of H4ByteStream. In the new code the parser collects each _h4:byteStream/@href_ and propagates it into the associated instance of H4ByteStream. After that, **All Of The Downstream Processing Is The Same!**
 
-**whew**
+#Access
 
-That was a bunch. Here's how it works. On the test server I have two sets of dmr++ files, one for A2 and one for A3. Also, this server is running the S3 Gateway code which means the **it does A1 too**. So this server  is run-in the code to process ALL of our tests.
+On the new test server I have two sets of dmr++ files, one for A2 and one for A3. Also, this server is running the S3 Gateway code which means the **it does A1 too**. 
+
+_This server is running the code to process ALL of our tests for all of our architectures._
 
 The fixed IP is here: http://52.20.142.186:8080/opendap/
 
