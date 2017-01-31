@@ -23,7 +23,7 @@ And I have added it to our DNS service as cloudydap.opendap.org
 
 I branched the cloudydap github project for architecture 3:
 
-*https://github.com/OPENDAP/cloudydap/tree/arch3*
+**https://github.com/OPENDAP/cloudydap/tree/arch3**
 
 And started adapting the content to work with the new A3 service stack that supports all three architectures.
 
