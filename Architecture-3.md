@@ -21,12 +21,17 @@ And I have added it to our DNS service as cloudydap.opendap.org
 
 # Shell Scripts For Use Cases
 
-The shell scripts checked into 
-## Aggregation Emulator Scripts
-I have created a branch of the cloudydap github project called arch3: https://github.com/OPENDAP/cloudydap/tree/arch3
-In which I have altered the aggemujator scripts as follows:
+I branched the cloudydap github project for architecture 3:
 
-I created versions of the aggregation emulator scripts for each architecture:
+         https://github.com/OPENDAP/cloudydap/tree/arch3
+
+And started adapting the content to work with the new A3 service stack that support all three architectures.
+
+## Aggregation Emulator Scripts
+
+I have altered the aggEmulator scripts as follows:
+
+I created new versions of the aggregation emulator scripts, one for each architecture:
 ```
 -rwxr-xr-x@ 1 ndp  staff       642 Jan 30 17:03 arch1_aggTestAirs
 -rwxr-xr-x@ 1 ndp  staff       658 Jan 30 16:55 arch1_aggTestMerra2
