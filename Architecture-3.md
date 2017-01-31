@@ -8,7 +8,8 @@ That was a bunch. Here's how it works. On the test server I have two sets of dmr
 
 Please find the associated Hyrax server:
 
-Architecture 1:  http://a3cft.opendap.org:8080/s3/cloudydap/
-Architecture 2:  http://a3cft.opendap.org:8080/opendap/arch2/
-Architecture 3:  http://a3cft.opendap.org:8080/opendap/arch3/
-
+|Version        | Access URL                                   |
+|---------------|----------------------------------------------|
+|Architecture 1 | http://a3cft.opendap.org:8080/s3/cloudydap/  |
+|Architecture 2 | http://a3cft.opendap.org:8080/opendap/arch2/ |
+|Architecture 3 | http://a3cft.opendap.org:8080/opendap/arch3/ |
