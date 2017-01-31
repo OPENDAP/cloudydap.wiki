@@ -42,7 +42,7 @@ Usage Example:
 
 # TODO
 
-1. Adapt the shell scripts and other material in the `cloudydap/shell/use-cases` directory to utilize this system for all use-cases and architectures.
+1. Adapt the shell scripts and other material in the `cloudydap/shell/use-cases` directory to utilize this EC2 system for all use-cases and architectures.
 1. Remove all unused material (scripts, files, bes comanda files, etc) from `cloudydap/shell/use-cases`. (Could be copied to an as yet to be created subduer named "unused for example)
 1. In the use-cases dir we should have a set of scripts that run each use-case on each architecture. and three "master" scripts (one for each architecture) that launch all the use-cases for that particular architecture.
 1. My lack if familiarity  with contents of `cloudydap/shell/use-cases` may mean that I am asking for a NO-OP but I gotta say it anyway. 
