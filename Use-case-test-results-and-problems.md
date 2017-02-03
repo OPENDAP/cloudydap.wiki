@@ -15,9 +15,10 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 # Performance of Arch #1 vs. #2 vs. #3
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
-|02/03/2017|use case 2  DMR  |5.527s |1.18s    |1.39s    |         |
-|02/03/2017|use case 2  DAP4 |0.443s |1.064s   |1.127s   |         |
-|02/03/2017|use case 2  D4SS |0.273s |0.803s   |0.821s   |         |
+|02/03/2017|use case 2  DMR  |5.527s |1.18s    |1.39s    | 3EC2    |
+|02/03/2017|use case 2  DAP4 |0.443s |1.064s   |1.127s   | 3EC2    |
+|02/03/2017|use case 2  D4SS |0.273s |0.803s   |0.821s   | 3EC2    |
+* 3EC2: 3 EC2 instances were used. Arch #3 runs the latest code.
 
 # Performance of Arch #1 vs. #2
 |Date      |Test             |Arch #2|Arch #1  |Note     |
@@ -52,6 +53,5 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 * dmrpp: Arch #2 used dmrpp resource instead of S3 gateway.
 * drmpp+bst: Arch #2 used dmrpp resource and besstandalone. Arch #1 used bescmdln.
 * drmpp+bln: Arch #2 used dmrpp resource and bescmdln. Arch #1 also used bescmdln.
-
 
 
