@@ -18,6 +18,9 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |02/03/2017|use case 2  DMR  |5.527s |1.18s    |1.39s    | 3EC2    |
 |02/03/2017|use case 2  DAP4 |0.443s |1.064s   |1.127s   | 3EC2    |
 |02/03/2017|use case 2  D4SS |0.273s |0.803s   |0.821s   | 3EC2    |
+|02/03/2017|use case 6  aggM |       |         |3m11s    |         |
+|02/03/2017|use case 7  aggA |       |         |2m12s    |         |
+
 * 3EC2: 3 EC2 instances were used. Arch #3 runs the latest code.
 
 # Performance of Arch #1 vs. #2
