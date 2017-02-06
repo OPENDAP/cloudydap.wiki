@@ -9,12 +9,15 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |12/11/2016|all              |0      |04:00 CST|
 |12/18/2016|use case 7       |1      |02:22 PST|
 |12/25/2016|all              |0      |04:00 CST|
-|01/08/2016|all              |0      |04:00 CST|
-|01/23/2016|all              |0      |12:00 CST|
+|01/08/2017|all              |0      |04:00 CST|
+|01/23/2017|all              |0      |12:00 CST|
+|02/05/2017|use case 3       |3      |04:00 CST - data reading for default handler failed|
 
 # Performance of Arch #1 vs. #2 vs. #3
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
+|02/03/2017|use case 6  aggM |17m53s |3m48s    |3m5s     | 3EC2    |
+|02/03/2017|use case 7  aggA |54m29s |2m22s    |2m4s     | 3EC2    |
 |02/03/2017|use case 2  DMR  |5.527s |1.18s    |1.39s    | 3EC2    |
 |02/03/2017|use case 2  DAP4 |0.443s |1.064s   |1.127s   | 3EC2    |
 |02/03/2017|use case 2  D4SS |0.273s |0.803s   |0.821s   | 3EC2    |
@@ -26,6 +29,9 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 # Performance of Arch #1 vs. #2
 |Date      |Test             |Arch #2|Arch #1  |Note     |
 |----------|-----------------|-------|---------|---------|
+|02/05/2017|use case 2  DMR  |1.282s |0.548s   |4:00am   | 
+|02/05/2017|use case 2  DAP4 |1.094s |0.394s   |4:00am   | 
+|02/05/2017|use case 2  D4SS |0.798s |0.312s   |4:00am   | 
 |01/25/2017|use case 6  aggM |3m 23s |18m      |dmrpp+bln|
 |01/25/2017|use case 2  DMR  |0.808s |0.742s   |dmrpp    |
 |01/25/2017|use case 2  DAP4 |1.093s |0.720s   |dmrpp    |
@@ -56,5 +62,4 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 * dmrpp: Arch #2 used dmrpp resource instead of S3 gateway.
 * drmpp+bst: Arch #2 used dmrpp resource and besstandalone. Arch #1 used bescmdln.
 * drmpp+bln: Arch #2 used dmrpp resource and bescmdln. Arch #1 also used bescmdln.
-
 
