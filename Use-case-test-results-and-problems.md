@@ -16,6 +16,8 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 # Performance of Arch #1 vs. #2 vs. #3
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
+|02/07/2017|use case 6  aggM |18m05s |3m48s    |3m13s    | 1EC2    |
+|02/07/2017|use case 7  aggA |56m34s |2m34s    |2m17s    | 1EC2    |
 |02/05/2017|use case 6  aggM |17m53s |3m48s    |3m5s     | 3EC2    |
 |02/05/2017|use case 7  aggA |54m29s |2m22s    |2m4s     | 3EC2    |
 |02/03/2017|use case 2  DMR  |5.527s |1.18s    |1.39s    | 3EC2    |
@@ -24,7 +26,9 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |02/03/2017|use case 6  aggM |       |         |3m11s    |         |
 |02/03/2017|use case 7  aggA |       |         |2m12s    |         |
 
-* 3EC2: 3 EC2 instances were used. Arch #3 runs the latest code.
+* 3EC2: 3 EC2 instances were used. Arch #3 EC2 instance runs the latest Hyrax code.
+* 1EC2: 1 EC2 instance was used. All 3 architectures run on the same host. 
+
 
 # Performance of Arch #1 vs. #2
 |Date      |Test             |Arch #2|Arch #1  |Note     |
