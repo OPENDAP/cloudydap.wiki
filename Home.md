@@ -2,8 +2,8 @@ Welcome to the cloudydap wiki!
 
 | Use-Case #   | Description | Test Scripts |
 |----------|-------------|--------|
-| **1**    |             |        |
-| **2**    |             |        |
+| **1**    |   Access the CF-enabled DAP2 Hyrax DDS, DAS and Data responses.      |   [test_1.sh](https://github.com/OPENDAP/cloudydap/blob/arch1/shell/use-cases/test_1.sh)     |
+| **2**    |   Access the CF-enabled DAP4 Hyrax DMR and Data responses.          |       |
 | **3**    |             |        |
 | **4**    |             |        |
 | **5**    |             |        |
