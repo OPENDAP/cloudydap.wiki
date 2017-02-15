@@ -3,7 +3,7 @@ Welcome to the cloudydap wiki!
 | Use-Case #   | Description | Test Scripts |
 |----------|-------------|--------|
 | **1**    |   Access the CF-enabled DAP2 Hyrax DDS, DAS and Data responses.      |   [test_1.sh](https://github.com/OPENDAP/cloudydap/blob/arch1/shell/use-cases/test_1.sh)     |
-| **2**    |   Access the CF-enabled DAP4 Hyrax DMR and Data responses.          | [test_2.sh](https://github.com/OPENDAP/cloudydap/blob/master/shell/use-cases/test_2.sh) [test_2_arch2.sh](https://github.com/OPENDAP/cloudydap/blob/master/shell/use-cases/test_2_arch2.sh)       |
+| **2**    |   Access the CF-enabled DAP4 Hyrax DMR and Data responses.          | [test_2.sh](https://github.com/OPENDAP/cloudydap/blob/master/shell/use-cases/test_2.sh) [test_2_arch2.sh](https://github.com/OPENDAP/cloudydap/blob/master/shell/use-cases/test_2_arch2.sh) [test_2_arch3.sh](https://github.com/OPENDAP/cloudydap/blob/master/shell/use-cases/test_2_arch3.sh)      |
 | **3**    |   Access the default DAP2 Hyrax DDS, DAS and Data responses.          |        |
 | **4**    |   Access the default DAP4 Hyrax DMR and Data responses.          |        |
 | **5**    |   Get netCDF-4 files with the CF-enabled DAP2 Hyrax FileOut netCDF responses.         |        |
