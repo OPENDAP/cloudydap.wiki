@@ -4,12 +4,12 @@ Welcome to the cloudydap wiki!
 |----------|-------------|--------|
 | **1**    |   Access the CF-enabled DAP2 Hyrax DDS, DAS and Data responses.      |   [test_1.sh](https://github.com/OPENDAP/cloudydap/blob/arch1/shell/use-cases/test_1.sh)     |
 | **2**    |   Access the CF-enabled DAP4 Hyrax DMR and Data responses.          |       |
-| **3**    |             |        |
-| **4**    |             |        |
-| **5**    |             |        |
+| **3**    |   Access the default DAP2 Hyrax DDS, DAS and Data responses.          |        |
+| **4**    |   Access the default DAP4 Hyrax DMR and Data responses.          |        |
+| **5**    |   Get netCDF-4 files with the CF-enabled DAP2 Hyrax FileOut netCDF responses.         |        |
 | **6**    | This test emulates a subset request for the MERRA2 aggregation in which a single value is retrieved from every aggregation member dataset. Nominal client query: PRECCU[0:1:*][1][1] | test_6.sh test_6_arch2.sh test_6_arch3.sh|
 | **7**    | This test emulates a subset request for the AIRS aggregation in which a single value is retrieved from every aggregation member dataset. Nominal client query: Temperature_A[0:1:*][1][1][1] | test_7.sh test_7_arch2.sh test_7_arch3.sh|
-| **8**    |             |        |
+| **8**    | Access the CF-enabled DAP Hyrax DDS,DAS,DMR and Data responses of an HDF5 file with contiguous storage.            |        |
 | **9**    |             |        |
 | **10**    | This test emulates a subset request for the AIRS aggregation in which a 3x6x21 pixel area is retrieved from every aggregation member dataset. In this test the location of the area was chosen such that 2 of the 8 chunks of the variable are required to formulate the response. Nominal client query: Temperature_A[0:1:*][13:1:15][40:1:45][175:1:195] | test_10.sh test_10_arch2.sh test_10_arch3.sh|
 | **11**    | This test emulates a subset request for the AIRS aggregation in which the requested variable is decimated for every aggregation member dataset. Nominal client query: Temperature_A[0:1:*][0:8:23][0:15:179][0:15:359] | test_11.sh test_11_arch2.sh test_11_arch3.sh|
