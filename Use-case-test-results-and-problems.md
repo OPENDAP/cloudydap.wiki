@@ -17,6 +17,7 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
 |02/16/2017|use case 15 aggA |       |32m36s   |38m08s   | 1EC2    |
+|02/15/2017|use case 14 aggM |       |8h11m11s   |1h27m51s  | 1EC2    |
 |02/15/2017|use case 13 aggM |       |9m17s   |11m29s   | 1EC2    |
 |02/15/2017|use case 12 aggM |       |5m2s   |4m39s   | 1EC2    |
 |02/15/2017|use case 11 aggA |       |6m6s   |7m34s   | 1EC2    |
@@ -71,4 +72,3 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 * dmrpp: Arch #2 used dmrpp resource instead of S3 gateway.
 * drmpp+bst: Arch #2 used dmrpp resource and besstandalone. Arch #1 used bescmdln.
 * drmpp+bln: Arch #2 used dmrpp resource and bescmdln. Arch #1 also used bescmdln.
-
