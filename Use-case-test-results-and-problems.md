@@ -17,7 +17,7 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
 |02/16/2017|use case 15 aggA |       |32m36s   |38m08s   | 1EC2    |
-|02/15/2017|use case 12 aggA |       |5m2s   |4m39s   | 1EC2    |
+|02/15/2017|use case 12 aggM |       |5m2s   |4m39s   | 1EC2    |
 |02/15/2017|use case 11 aggA |       |6m6s   |7m34s   | 1EC2    |
 |02/15/2017|use case 10 aggA |       |3m17s   |3m07s   | 1EC2    |
 |02/07/2017|use case 6  aggM |18m05s |3m48s    |3m13s    | 1EC2    |
