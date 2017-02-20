@@ -1,6 +1,6 @@
 | Use-Case #   | Description | Test Scripts |
 |----------|-------------|--------|
-| **1**    |   Access the CF-enabled DAP2 Hyrax DDS, DAS and Data responses.      |   [test_1.sh](https://github.com/OPENDAP/cloudydap/blob/arch1/shell/use-cases/test_1.sh)     |
+| **[1](https://github.com/OPENDAP/cloudydap/wiki/Trade-Study-Use-Case-1---DAP2-with-CF)**    |   Access the CF-enabled DAP2 Hyrax DDS, DAS and Data responses.      |   [test_1.sh](https://github.com/OPENDAP/cloudydap/blob/arch1/shell/use-cases/test_1.sh)     |
 | **2**    |   Access the CF-enabled DAP4 Hyrax DMR and Data responses.          | [test_2.sh](https://github.com/OPENDAP/cloudydap/blob/master/shell/use-cases/test_2.sh) [test_2_arch2.sh](https://github.com/OPENDAP/cloudydap/blob/master/shell/use-cases/test_2_arch2.sh) [test_2_arch3.sh](https://github.com/OPENDAP/cloudydap/blob/master/shell/use-cases/test_2_arch3.sh)      |
 | **3**    |   Access the default DAP2 Hyrax DDS, DAS and Data responses.          |  [test_3.sh](https://github.com/OPENDAP/cloudydap/blob/arch1/shell/use-cases/test_3.sh)      |
 | **4**    |   Access the default DAP4 Hyrax DMR and Data responses.          |     [test_4.sh](https://github.com/OPENDAP/cloudydap/blob/arch1/shell/use-cases/test_4.sh)   |
