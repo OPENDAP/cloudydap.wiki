@@ -20,7 +20,7 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |02/19/2017|use case 13 aggM | 18m16s|9m32s   |11m15s   | 1EC2    |
 |02/19/2017|use case 12 aggM | 18m35s|4m56s   |4m31s   | 1EC2    |
 |02/19/2017|use case 11 aggA | 1h1m1s  |6m30s   |7m39s   | 1EC2    |
-|02/19/2017|use case 10 aggA |  1h10s|3m9s   |3m05s   | 1EC2    |
+|02/19/2017|use case 10 aggA |  1h10s|3m9s   |3m5s   | 1EC2    |
 |02/19/2017|use case 7  aggA |59m31s |2m26s    |2m12s    | 1EC2    |
 |02/19/2017|use case 6  aggM |19m16s |3m43s    |3m6s     | 1EC2    |
 |02/16/2017|use case 15 aggA |  n/a  |32m36s   |38m08s   | 1EC2    |
