@@ -12,10 +12,12 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |01/08/2017|all              |0      |04:00 CST|
 |01/23/2017|all              |0      |12:00 CST|
 |02/05/2017|use case 3       |3      |04:00 CST - data reading for default handler failed|
+|02/19/2017|all              |0      |04:00 CST|
 
 # Performance of Arch #1 vs. #2 vs. #3
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
+|02/19/2017|use case 6  aggM |19m16s |3m43s    |3m6s     | 1EC2    |
 |02/16/2017|use case 15 aggA |  n/a  |32m36s   |38m08s   | 1EC2    |
 |02/15/2017|use case 14 aggM |  n/a  |8h11m11s   |1h27m51s  | 1EC2    |
 |02/15/2017|use case 13 aggM |  n/a  |9m17s   |11m29s   | 1EC2    |
