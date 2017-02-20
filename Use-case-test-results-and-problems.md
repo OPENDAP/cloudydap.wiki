@@ -17,7 +17,8 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 # Performance of Arch #1 vs. #2 vs. #3
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
-|02/15/2017|use case 12 aggM | 18m35s|4m56s   |4m31s   | 1EC2    |
+|02/19/2017|use case 13 aggM | 18m16s|9m32s   |11m15s   | 1EC2    |
+|02/19/2017|use case 12 aggM | 18m35s|4m56s   |4m31s   | 1EC2    |
 |02/19/2017|use case 11 aggA | 1h1m1s  |6m30s   |7m39s   | 1EC2    |
 |02/19/2017|use case 10 aggA |  1h10s|3m9s   |3m05s   | 1EC2    |
 |02/19/2017|use case 7  aggA |59m31s |2m26s    |2m12s    | 1EC2    |
