@@ -14,11 +14,16 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |02/05/2017|use case 3       |3      |04:00 CST - data reading for default handler failed|
 |02/19/2017|all              |0      |04:00 CST - all 15 tests ended 22:07 CST.|
 |02/26/2017|all              |0      |04:00 CST - all 17 tests ended on 2/27/2017 01:58 CST.|
+|02/28/2017|all              |0      |00:08 CST - all 17 tests ended on 2/28/2017 23:51 CST with overlap between Arch1 and Arch2.|
+
 
 
 # Performance of Arch #1 vs. #2 vs. #3
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
+|02/28/2017|All for Arch #3  | n/a   | n/a     | 1h43m   | Started at 22:08am CST |
+|02/28/2017|All for Arch #2  | n/a   | 1h51m   | n/a     | Started at 20:08am CST |
+|02/28/2017|All for Arch #1  | 20h44m| n/a    | n/a     | Started at 00:08am CST  |
 |02/26/2017|use case 17 aggA |58m31s | 5m52s | 5m51s  | 1EC2    |
 |02/26/2017|use case 16 aggM |18m51s |16m15s   | 15m41s  | 1EC2    |
 |02/26/2017|use case 15 aggA |10h6m7s |29m28s   |27m26s   | 1EC2    |
