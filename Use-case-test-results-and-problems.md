@@ -15,12 +15,26 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 |02/19/2017|all              |0      |04:00 CST - all 15 tests ended 22:07 CST.|
 |02/26/2017|all              |0      |04:00 CST - all 17 tests ended on 2/27/2017 01:58 CST.|
 |02/28/2017|all              |0      |00:08 CST - all 17 tests ended on 2/28/2017 23:51 CST with overlap between Arch1 and Arch2.|
+|03/05/2017|all              |0      |04:00 CST - all 17 tests ended on 3/06/2017 02:13 CST.|
 
 
 
 # Performance of Arch #1 vs. #2 vs. #3
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
+|03/05/2017|use case 17 aggA |58m28s | 6m11s | 6m591s  | 1EC2    |
+|03/05/2017|use case 16 aggM |19m4s |6m17s   | 5m46s  | 1EC2    |
+|03/05/2017|use case 15 aggA |10h20m8s |29m17s   |38m27s   | 1EC2    |
+|03/05/2017|use case 14 aggM |3h12m48s| 32m31s  | 30m41s  | 1EC2    |
+|03/05/2017|use case 13 aggM | 18m18s|9m21s    |10m57s   | 1EC2    |
+|03/05/2017|use case 12 aggM | 18m19s|4m59s    |4m27s    | 1EC2    |
+|03/05/2017|use case 11 aggA |56m57s |6m26s    |7m18s    | 1EC2    |
+|03/05/2017|use case 10 aggA |56m23s |3m13s    |2m53s    | 1EC2    |
+|03/05/2017|use case 7  aggA |57m13s |2m26s    |2m10s    | 1EC2    |
+|03/05/2017|use case 6  aggM |19m03s |3m59s    |3m8s     | 1EC2    |
+|03/05/2017|use case 2  D4SS |0.210s |0.957s   |0.791s   | 1EC2    |
+|03/05/2017|use case 2  DAP4 |0.221s |1.054s   |0.957s   | 1EC2    |
+|03/05/2017|use case 2  DMR  |9.126s |0.828s   |0.768s   | 1EC2    |
 |03/04/2017|All for Arch #3  | n/a   | n/a     | 1h48m   | Started at 4:08am CST |
 |03/03/2017|All for Arch #2  | n/a   | 1h40m   | n/a     | Started at 4:08am CST |
 |03/02/2017|All for Arch #1  |  19h| n/a    | n/a     | Started at 4:08am CST  |
