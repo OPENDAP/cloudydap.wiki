@@ -21,6 +21,9 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 # Performance of Arch #1 vs. #2 vs. #3
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
+|03/04/2017|All for Arch #3  | n/a   | n/a     | 1h48m   | Started at 4:08am CST |
+|03/03/2017|All for Arch #2  | n/a   | 1h40m   | n/a     | Started at 4:08am CST |
+|03/02/2017|All for Arch #1  |  19h| n/a    | n/a     | Started at 4:08am CST  |
 |02/28/2017|All for Arch #3  | n/a   | n/a     | 1h43m   | Started at 22:08am CST |
 |02/28/2017|All for Arch #2  | n/a   | 1h51m   | n/a     | Started at 20:08am CST |
 |02/28/2017|All for Arch #1  | 20h44m| n/a    | n/a     | Started at 00:08am CST  |
