@@ -91,8 +91,9 @@ Sources of usage information:
 NASA DAAC OPeNDAP logs are the only real-life source of user DAP requests so it is important to mine them for useful information. The following information should be extracted for at least one of the data collections appearing in those logs:
 
 * Number (min/ave/max) of DAP requests per day.
-* Percentage of metadata and data DAP requests from the daily results.
+* Percentage of metadata and data DAP requests from the daily total.
 * Total byte size (min/ave/max) of DAP responses per day.
+* Typica byte size of a metadata DAP response.
 * DAP response daily total byte size as percentage of the total size of the data hosted.
 * Number (min/ave/max) of arrays (variables, HDF5 datasets) in one DAP request.
 * How often was the same file accessed in a given time period (e.g. one day).
