@@ -86,16 +86,17 @@ Sources of usage information:
 
 * AWS Hourly Usage and Cost Reports,
 * S3 access logs,
-* Hyrax (Tomcat) access logs,
 * NASA DAAC OPeNDAP logs.
 
-NASA DAAC OPeNDAP logs are the only real-life source of user DAP requests so it is important to mine them for useful information as much as possible. The following information should be extracted from them:
+NASA DAAC OPeNDAP logs are the only real-life source of user DAP requests so it is important to mine them for useful information. The following information should be extracted for at least one of the data collections appearing in those logs:
 
-* Relative frequency of different DAP request types.
-* Whether DAP data requests are subsettings, aggregations, file downloads.
-* Data source files in DAP requests.
+* Number (min/ave/max) of DAP requests per day.
+* Percentage of metadata and data DAP requests from the daily results.
+* Total byte size (min/ave/max) of DAP responses per day.
+* DAP response daily total byte size as percentage of the total size of the data hosted.
+* Number (min/ave/max) of arrays (variables, HDF5 datasets) in one DAP request.
 * How often was the same file accessed in a given time period (e.g. one day).
-* Return file access rate on the 2nd, 3rd, etc. successive period/day since the first time the file was accessed.
+* Return file access rate on the 2nd, 3rd, etc. successive day since the first time the file was accessed.
 
 AWS Hourly Usage and Cost Reports can provide information on:
 
