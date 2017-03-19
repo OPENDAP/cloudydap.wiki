@@ -22,6 +22,23 @@ Hyrax fails to produce correct outputs occasionally. This table will record the 
 # Performance of Arch #1 vs. #2 vs. #3
 |Date      |Test             |Arch #1|Arch #2  |Arch #3  |Note     |
 |----------|-----------------|-------|---------|---------|---------|
+|03/13/2017|use case 21 |1h15m41s | 3h37m28s | 5h17m12s  | 1EC2    |
+|03/13/2017|use case 20 |1h8m12s | 4h55m55s | 6h47m24s  | 1EC2    |
+|03/13/2017|use case 19 |1h4m55s | 1h50m1s | 3h0m29s  | 1EC2    |
+|03/12/2017|use case 18 |44m53s | 1h30m59s | 2h21m53s  | 1EC2    |
+|03/12/2017|use case 17 aggA |1h35s | 6m5s | 5m49s  | 1EC2    |
+|03/12/2017|use case 16 aggM |26m46s |6m18s   | 6m46s  | 1EC2    |
+|03/12/2017|use case 15 aggA |9h42m24s |31m36s   |34m36s   | 1EC2    |
+|03/12/2017|use case 14 aggM |3h8m10s| 33m8s  | 34m10s  | 1EC2    |
+|03/12/2017|use case 13 aggM | 18m34s|8m44s    |11m6s   | 1EC2    |
+|03/12/2017|use case 12 aggM | 18m51s|4m58s    |4m12s    | 1EC2    |
+|03/12/2017|use case 11 aggA |59m10s |6m13s    |7m13s    | 1EC2    |
+|03/12/2017|use case 10 aggA |57m19s |3m6s    |2m55s    | 1EC2    |
+|03/12/2017|use case 7  aggA |59m16s |2m21s    |2m13s    | 1EC2    |
+|03/12/2017|use case 6  aggM |19m33s |3m40s    |3m5s     | 1EC2    |
+|03/12/2017|use case 2  D4SS |0.211s |0.782s   |0.797s   | 1EC2    |
+|03/12/2017|use case 2  DAP4 |0.246s |1.208s   |1.086s   | 1EC2    |
+|03/12/2017|use case 2  DMR  |14.547s |0.779s   |0.783s   | 1EC2    |
 |03/05/2017|use case 17 aggA |58m28s | 6m11s | 6m19s  | 1EC2    |
 |03/05/2017|use case 16 aggM |19m4s |6m17s   | 5m46s  | 1EC2    |
 |03/05/2017|use case 15 aggA |10h20m8s |29m17s   |38m27s   | 1EC2    |
